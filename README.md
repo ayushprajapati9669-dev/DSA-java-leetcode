@@ -16,9 +16,19 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Tree
 |  |
 | ------- |
+| [0100-same-tree](https://github.com/ayushprajapati9669-dev/DSA-java-leetcode/tree/master/0100-same-tree) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/ayushprajapati9669-dev/DSA-java-leetcode/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 ## Binary Tree
 |  |
 | ------- |
+| [0100-same-tree](https://github.com/ayushprajapati9669-dev/DSA-java-leetcode/tree/master/0100-same-tree) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/ayushprajapati9669-dev/DSA-java-leetcode/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
+## Depth-First Search
+|  |
+| ------- |
+| [0100-same-tree](https://github.com/ayushprajapati9669-dev/DSA-java-leetcode/tree/master/0100-same-tree) |
+## Breadth-First Search
+|  |
+| ------- |
+| [0100-same-tree](https://github.com/ayushprajapati9669-dev/DSA-java-leetcode/tree/master/0100-same-tree) |
 <!---LeetCode Topics End-->
