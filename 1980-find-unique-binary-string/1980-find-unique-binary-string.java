@@ -13,9 +13,7 @@ class Solution {
     public void bs(int n,String binaryStr){
         if(n==0){
            if(search(binaryStr)){
-            if(ans.equals("")){
                   ans=binaryStr;
-            } 
            }; 
            return;
         }
