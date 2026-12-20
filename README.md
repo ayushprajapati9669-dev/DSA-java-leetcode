@@ -43,6 +43,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0090-subsets-ii](https://github.com/ayushprajapati9669-dev/DSA-java-leetcode/tree/master/0090-subsets-ii) |
 | [0401-binary-watch](https://github.com/ayushprajapati9669-dev/DSA-java-leetcode/tree/master/0401-binary-watch) |
 | [1980-find-unique-binary-string](https://github.com/ayushprajapati9669-dev/DSA-java-leetcode/tree/master/1980-find-unique-binary-string) |
+| [3211-generate-binary-strings-without-adjacent-zeros](https://github.com/ayushprajapati9669-dev/DSA-java-leetcode/tree/master/3211-generate-binary-strings-without-adjacent-zeros) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -50,11 +51,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0090-subsets-ii](https://github.com/ayushprajapati9669-dev/DSA-java-leetcode/tree/master/0090-subsets-ii) |
 | [0401-binary-watch](https://github.com/ayushprajapati9669-dev/DSA-java-leetcode/tree/master/0401-binary-watch) |
 | [1461-check-if-a-string-contains-all-binary-codes-of-size-k](https://github.com/ayushprajapati9669-dev/DSA-java-leetcode/tree/master/1461-check-if-a-string-contains-all-binary-codes-of-size-k) |
+| [3211-generate-binary-strings-without-adjacent-zeros](https://github.com/ayushprajapati9669-dev/DSA-java-leetcode/tree/master/3211-generate-binary-strings-without-adjacent-zeros) |
 ## String
 |  |
 | ------- |
 | [1461-check-if-a-string-contains-all-binary-codes-of-size-k](https://github.com/ayushprajapati9669-dev/DSA-java-leetcode/tree/master/1461-check-if-a-string-contains-all-binary-codes-of-size-k) |
 | [1980-find-unique-binary-string](https://github.com/ayushprajapati9669-dev/DSA-java-leetcode/tree/master/1980-find-unique-binary-string) |
+| [3211-generate-binary-strings-without-adjacent-zeros](https://github.com/ayushprajapati9669-dev/DSA-java-leetcode/tree/master/3211-generate-binary-strings-without-adjacent-zeros) |
 ## Rolling Hash
 |  |
 | ------- |
