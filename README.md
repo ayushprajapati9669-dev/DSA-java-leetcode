@@ -38,9 +38,11 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0078-subsets](https://github.com/ayushprajapati9669-dev/DSA-java-leetcode/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/ayushprajapati9669-dev/DSA-java-leetcode/tree/master/0090-subsets-ii) |
+| [0401-binary-watch](https://github.com/ayushprajapati9669-dev/DSA-java-leetcode/tree/master/0401-binary-watch) |
 ## Bit Manipulation
 |  |
 | ------- |
 | [0078-subsets](https://github.com/ayushprajapati9669-dev/DSA-java-leetcode/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/ayushprajapati9669-dev/DSA-java-leetcode/tree/master/0090-subsets-ii) |
+| [0401-binary-watch](https://github.com/ayushprajapati9669-dev/DSA-java-leetcode/tree/master/0401-binary-watch) |
 <!---LeetCode Topics End-->
