@@ -11,15 +11,17 @@ class Solution {
        }
        return true;
     }
-    public void bs(int n,String binaryStr){
+    public boolean bs(int n,String binaryStr){
         if(n==0){
            if(search(binaryStr)){
                   ans=binaryStr;
+                  return true;
            }; 
-           return;
+           return false;
+           
         }
-        bs(n-1,binaryStr+"0");
-        bs(n-1,binaryStr+"1");
+       return  bs(n-1,binaryStr+"0") || bs(n-1,binaryStr+"1");
+        
     }
     public String findDifferentBinaryString(String[] nums) {
       numsStr=nums;
