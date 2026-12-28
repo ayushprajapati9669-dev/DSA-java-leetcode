@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0017-letter-combinations-of-a-phone-number](https://github.com/ayushprajapati9669-dev/DSA-java-leetcode/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/ayushprajapati9669-dev/DSA-java-leetcode/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [1461-check-if-a-string-contains-all-binary-codes-of-size-k](https://github.com/ayushprajapati9669-dev/DSA-java-leetcode/tree/master/1461-check-if-a-string-contains-all-binary-codes-of-size-k) |
 | [1980-find-unique-binary-string](https://github.com/ayushprajapati9669-dev/DSA-java-leetcode/tree/master/1980-find-unique-binary-string) |
@@ -39,6 +40,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Backtracking
 |  |
 | ------- |
+| [0017-letter-combinations-of-a-phone-number](https://github.com/ayushprajapati9669-dev/DSA-java-leetcode/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0078-subsets](https://github.com/ayushprajapati9669-dev/DSA-java-leetcode/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/ayushprajapati9669-dev/DSA-java-leetcode/tree/master/0090-subsets-ii) |
 | [0401-binary-watch](https://github.com/ayushprajapati9669-dev/DSA-java-leetcode/tree/master/0401-binary-watch) |
@@ -55,6 +57,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0017-letter-combinations-of-a-phone-number](https://github.com/ayushprajapati9669-dev/DSA-java-leetcode/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [1461-check-if-a-string-contains-all-binary-codes-of-size-k](https://github.com/ayushprajapati9669-dev/DSA-java-leetcode/tree/master/1461-check-if-a-string-contains-all-binary-codes-of-size-k) |
 | [1980-find-unique-binary-string](https://github.com/ayushprajapati9669-dev/DSA-java-leetcode/tree/master/1980-find-unique-binary-string) |
 | [3211-generate-binary-strings-without-adjacent-zeros](https://github.com/ayushprajapati9669-dev/DSA-java-leetcode/tree/master/3211-generate-binary-strings-without-adjacent-zeros) |
